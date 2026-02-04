@@ -29,7 +29,7 @@
     <div class="w-full max-w-md bg-white rounded-2xl shadow-xl overflow-hidden">
         
         <div id="statusCard" class="bg-gradient-to-br from-purple-500 to-indigo-600 text-white p-8 text-center transition-colors duration-500">
-            <p class="text-purple-100 text-sm font-medium tracking-wider uppercase mb-1">本週剩餘預算</p>
+            <p class="text-purple-100 text-sm font-medium tracking-wider uppercase mb-1">本週剩餘預算(月津港期間版)</p>
             <h1 class="text-5xl font-bold tracking-tight">$ <span id="balanceDisplay">2100</span></h1>
         </div>
 
@@ -72,7 +72,7 @@
     </div>
 
 <script>
-    const TOTAL_BUDGET = 2100;
+    const TOTAL_BUDGET = 4800;
     let editIndex = -1;
     let data = JSON.parse(localStorage.getItem('food_budget_v3')) || { lastReset: 0, expenses: [] };
 
@@ -198,3 +198,4 @@
 </script>
 </body>
 </html>
+
